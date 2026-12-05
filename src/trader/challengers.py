@@ -122,7 +122,7 @@ def simulate(weights: pd.DataFrame, opens: pd.DataFrame, *, slippage_bps: float 
     return rets
 
 
-MIN_DAYS_FOR_RATIOS = 20  # annualised CAGR/Sharpe over a few days are noise
+MIN_DAYS_FOR_RATIOS = 126  # about 6 months, as the promotion rule; shorter annualised figures are noise
 
 
 def summarize(rets: pd.Series) -> dict:
@@ -136,7 +136,10 @@ def summarize(rets: pd.Series) -> dict:
            "cagr": float("nan"), "sharpe": float("nan"),
            "max_drawdown": float(min(0.0, (eq / peak - 1).min()))}
     if len(rets) >= MIN_DAYS_FOR_RATIOS:
-        p = performance(eq)
+        # The curve must start at 1.0 *before* the first day's return, or CAGR/Sharpe
+        # silently drop day 1 while total_return keeps it (seen 2026-12-05).
+        start = pd.Series([1.0], index=[rets.index[0] - pd.Timedelta(days=1)])
+        p = performance(pd.concat([start, eq]))
         out["cagr"], out["sharpe"] = p["cagr"], p["sharpe"]
     return out
 

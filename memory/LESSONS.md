@@ -1,5 +1,18 @@
 # Lessons (append new ones at the top, with the date and the evidence)
 
+## 2026-12-05: weekly review
+- **Bug fixed: forward CAGR/Sharpe dropped day 1.** summarize() built the equity curve from the first
+  day's return onward, so performance() measured from after day 1 while total_return included it.
+  spy_only showed total -4.08% but CAGR -1.23%. The curve now starts at 1.0 before day 1.
+- **Annualised figures over 20 days are noise.** momentum_12_1_top10 showed +89.8% CAGR from a +0.13% total.
+  CAGR/Sharpe now appear only after 126 trading days, the same bar as the promotion rule.
+- **Account:** -3.93% since 11-03 vs SPY -3.47% (24 days). Since the 11-12 switch it is -4.12% at the 12-04
+  close vs the forward record's -3.68% to the 12-04 open, the usual timing offset. Tracking is fine.
+- **Forward (14-20 days):** momentum_12_1_top10 is the only one positive (+0.1%); the 1.5x leverage version
+  is worst (-5.9%, max DD -13.3%). Still noise; nothing near promotion. No new fills or challengers.
+- **Infrastructure:** on 12-04 the session moved to a fresh container (no venv, cache or worktree).
+  The daily steps rebuilt everything from GitHub in about 1 minute and the push still worked, so the setup holds up.
+
 ## 2026-11-28: weekly review
 - **Recovery week.** The account is -4.16% since 11-03 (SPY -3.45%) at the 11-27 close, up from -9.55% a
   week earlier. Equity 95,842 = 71 VOO + 176 QQQM + 1,110 cash at the 11-27 closes, so it matches exactly.

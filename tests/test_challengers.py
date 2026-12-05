@@ -89,3 +89,14 @@ def test_stopped_challengers_are_kept_but_not_tracked(tmp_path):
     assert [c.name for c in load_challengers(p)] == ["a"]
     assert [c.name for c in load_challengers(p, include_stopped=True)] == ["a", "b"]
     assert "stopped" not in load_challengers(p, include_stopped=True)[1].spec
+
+
+def test_summarize_ratios_include_the_first_day():
+    from trader.challengers import MIN_DAYS_FOR_RATIOS, summarize
+    idx = pd.bdate_range("2026-01-02", periods=MIN_DAYS_FOR_RATIOS)
+    rets = pd.Series(0.0, index=idx)
+    rets.iloc[0] = -0.10                      # all the loss is on day 1
+    s = summarize(rets)
+    assert s["total_return"] == pytest.approx(-0.10)
+    assert s["cagr"] < -0.10                  # under a year, so the annualised loss is bigger
+    assert np.isnan(summarize(rets.iloc[:MIN_DAYS_FOR_RATIOS - 1])["cagr"])  # too short to annualise
