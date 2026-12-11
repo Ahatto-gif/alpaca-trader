@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Artifact",
+      "ArtifactData",
+      "Bash(grep)",
+      "Bash(sed)",
+      "Bash(git pull)",
+      "Bash(git status)",
+      "Bash(git rev-parse)",
+      "Bash(trader review)",
+      "Bash(pytest)",
+      "mcp__claude-code-remote__get_session",
+      "mcp__claude-code-remote__get_trigger",
+      "mcp__claude-code-remote__read_documentation"
+    ]
+  }
+}
