@@ -1,5 +1,23 @@
 # Lessons (append new ones at the top, with the date and the evidence)
 
+## 2026-12-12: weekly review
+- **Account tracking SPY perfectly.** -6.44% since 11-03 vs SPY -6.43%, a 0.01% difference over 29 days
+  and a volatile market (down 8% at the worst). The strategy's job is to match the market, not beat it;
+  this is working as designed. No execution issues.
+- **Momentum is best of the challengers so far.** momentum_12_1_top10 is -4.86% (25 days) vs core_voo_qqqm
+  at -7.70% (19 days) and SPY at -8.14%. Still all noise (need 126 days for stats), but noted.
+- **VOO/QQQM fills are wider than SPY/QQQ, but only one outlier so far.** The VOO buy on 11-12 filled
+  at +17 bps (694.10 decision, 695.28 fill). Over 12 total fills, the mean is 3.6 bps (median 1.8 bps),
+  still below the 5 bps assumption. Keep watching; don't adjust yet.
+- **Trade ledger:** 8 closed trades all from portfolio switches (no strategy-driven exits). NVDA's -693
+  loss is old-stock slippage (held 1 day), not an edge problem. P&L is market -821.79 + selection +1,004,
+  the swing coming from leverage on the sell-off (VOO/QQQM fall harder than SPY). Execution cost was
+  minimal (-2.98 on 2 trades that have it).
+- **Promotion:** no challenger has been live long enough (need 126 days). momentum_12_1_top10 and
+  tilt_qqq80_spy20 are tracking well but are only 25 and 19 days old. Continue to watch.
+- **Daily-loss rule:** fired on 11-25 (-3.42% vs prior close), blocking buys. No effect other than
+  a one-day delay (no buys were needed). Keep it as cheap crash insurance.
+
 ## 2026-12-05: weekly review
 - **Bug fixed: forward CAGR/Sharpe dropped day 1.** summarize() built the equity curve from the first
   day's return onward, so performance() measured from after day 1 while total_return included it.
