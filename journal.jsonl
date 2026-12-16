@@ -56,3 +56,5 @@
 {"time": "2026-12-14 09:35:46.386089-05:00", "equity": 94222.63, "signals": {"VOO": 1.0, "QQQM": 1.0}, "weights": {"VOO": 0.4975, "QQQM": 0.4975}, "orders": {}, "submitted": [], "ref_prices": {}, "notes": [], "dry_run": false}
 {"time": "2026-12-15 09:35:55.407220-05:00", "equity": 92985.83, "signals": {"VOO": 1.0, "QQQM": 1.0}, "weights": {"VOO": 0.4975, "QQQM": 0.4975}, "orders": {}, "submitted": [], "ref_prices": {}, "notes": [], "dry_run": true}
 {"time": "2026-12-15 09:35:57.594658-05:00", "equity": 92947.7, "signals": {"VOO": 1.0, "QQQM": 1.0}, "weights": {"VOO": 0.4975, "QQQM": 0.4975}, "orders": {}, "submitted": [], "ref_prices": {}, "notes": [], "dry_run": false}
+{"time": "2026-12-16 09:35:38.516963-05:00", "equity": 92281.3, "signals": {"VOO": 1.0, "QQQM": 1.0}, "weights": {"VOO": 0.4975, "QQQM": 0.4975}, "orders": {}, "submitted": [], "ref_prices": {}, "notes": [], "dry_run": true}
+{"time": "2026-12-16 09:35:40.828175-05:00", "equity": 92295.55, "signals": {"VOO": 1.0, "QQQM": 1.0}, "weights": {"VOO": 0.4975, "QQQM": 0.4975}, "orders": {}, "submitted": [], "ref_prices": {}, "notes": [], "dry_run": false}
