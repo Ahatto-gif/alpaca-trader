@@ -1,0 +1,4 @@
+symbol,qty,market_value,weight,avg_entry,price,unrealized_pl,unrealized_return
+QQQM,176.0,49209.6,0.501667,282.4094,279.6,-494.45,-0.00995
+VOO,71.0,47769.51,0.486986,695.28,672.81,-1595.37,-0.03232
+Cash,,1109.75,0.011313,,,,
