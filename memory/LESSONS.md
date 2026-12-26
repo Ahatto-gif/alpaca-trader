@@ -1,5 +1,23 @@
 # Lessons (append new ones at the top, with the date and the evidence)
 
+## 2026-12-26: weekly review (38 days)
+- **Account is 0.68% ahead of SPY through a volatile period.** Since 11-03: account -1.22%, SPY -1.89%,
+  difference +0.68% over 38 days with two sharp sell-offs (Nov 20-21, Nov 25) and a recovery. The 50/50
+  VOO/QQQM strategy is tracking and slightly outperforming on paper. No execution concerns.
+- **Execution remains tight.** 12 total fills average +3.6 bps (median +1.8 bps), well below the 5 bps
+  assumption, and the worst outlier (VOO +17 bps on 11-12) is just one event. No action on slippage_bps.
+- **QQQ-only challenger is tracking best over 34 days.** qqq_only: -0.59%, qqq_only: -0.59% vs core_voo_qqqm
+  at -2.10%. Still noise (need 126 days for Sharpe/CAGR), but the QQQ tilt is working in this period.
+  Momentum (momentum_12_1_top10, registered 11-04) is -0.66%, close behind. Leverage versions all worse.
+- **Promotion:** nothing reaches the bar. Need 126 trading days (until ~May 2027) and a 3-point CAGR edge
+  with no worse drawdown. QQQ-only is tracking best at -0.59% (too early to judge), momentum at -0.66%
+  (also too early). Leverage is higher risk and not needed yet. Continue monitoring.
+- **Trade ledger:** the 8 closed trades (old 8-stock portfolio, closed 11-05) remain: -693 (NVDA, 1 day), 
+  -277 (SPY, 7 days), -99 (META, 1 day), +23 (XOM, 1 day), +96 (AMZN, 1 day). All noise from one
+  rebalance; no pattern to follow. Execution cost was minimal.
+- **Daily-loss rule:** last fired 11-25 (account -3.42% vs prior close), blocking buys. No effect other
+  than a one-day delay on cash-sweep. Harmless insurance against a code bug buying into a crash. Keep it.
+
 ## 2026-12-12: weekly review
 - **Account tracking SPY perfectly.** -6.44% since 11-03 vs SPY -6.43%, a 0.01% difference over 29 days
   and a volatile market (down 8% at the worst). The strategy's job is to match the market, not beat it;
