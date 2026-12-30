@@ -6,3 +6,4 @@
 - 2026-11-25: market gapped down at the open (SPY -2.75%, QQQ -4.2% vs prior close); account -3.42% on the day tripped the 3% daily-loss rule (buys blocked). No trades needed anyway; verified against snapshots. Account -8.93% since 11-03 vs SPY -7.33%.
 - 2026-11-26: US market closed (Thanksgiving); no run. Equity 93.8k at the 11-25 close (recovered from 91.0k at the 11-25 open).
 - 2026-12-04: session moved to a fresh container; venv, data cache and trading-logs worktree rebuilt from the repo before the run. No trades needed.
+- 2026-12-25: market closed (Christmas); no trades. Line added 12-30, it had not reached this branch.
