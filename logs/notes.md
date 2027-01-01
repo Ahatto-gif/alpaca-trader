@@ -7,3 +7,4 @@
 - 2026-11-26: US market closed (Thanksgiving); no run. Equity 93.8k at the 11-25 close (recovered from 91.0k at the 11-25 open).
 - 2026-12-04: session moved to a fresh container; venv, data cache and trading-logs worktree rebuilt from the repo before the run. No trades needed.
 - 2026-12-25: market closed (Christmas); no trades. Line added 12-30, it had not reached this branch.
+- 2027-01-01: market closed (New Year's Day); no trading.
