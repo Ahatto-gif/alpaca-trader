@@ -1,12 +1,24 @@
 # Lessons (append new ones at the top, with the date and the evidence)
 
+## 2027-01-02: weekly review (42 days)
+- **Account:** -3.65% since 11-03 vs SPY -4.25% (+0.60%). Too short and small a gap to show an edge.
+- **Account vs champion:** the forward record shows -3.42% (11-13 open to 12-31 open); the account is about
+  -4.0% since the 11-12 close. VOO/QQQM averaged -3.3% open-to-open and -4.1% to the 12-31 close, so the
+  gap is the window, not execution.
+- **Forward, same start (11-04):** momentum_12_1_top10 +0.8%, qqq_only -2.2%, spy_only -4.8%,
+  core_spy_qqq_x1.5 -5.9% (max DD -13.3%). Don't compare these with records that start 11-12. All noise.
+- **No changes:** no new fills (slippage_bps stays 5), nothing near the 126-day bar, list at the 10 cap.
+- **Process failures found 12-30:** the dashboard sat on 12-11 data while daily replies said it was
+  refreshed (files were uploaded at most, datasets never repointed). Only report a step after checking
+  its result. Never type data into a page by hand: a replacement dashboard built that way had invented values.
+
 ## 2026-12-26: weekly review (38 days)
 - **Account is 0.68% ahead of SPY through a volatile period.** Since 11-03: account -1.22%, SPY -1.89%,
   difference +0.68% over 38 days with two sharp sell-offs (Nov 20-21, Nov 25) and a recovery. The 50/50
   VOO/QQQM strategy is tracking and slightly outperforming on paper. No execution concerns.
 - **Execution remains tight.** 12 total fills average +3.6 bps (median +1.8 bps), well below the 5 bps
   assumption, and the worst outlier (VOO +17 bps on 11-12) is just one event. No action on slippage_bps.
-- **QQQ-only challenger is tracking best over 34 days.** qqq_only: -0.59%, qqq_only: -0.59% vs core_voo_qqqm
+- **QQQ-only challenger is tracking best over 34 days.** qqq_only: -0.59% vs core_voo_qqqm
   at -2.10%. Still noise (need 126 days for Sharpe/CAGR), but the QQQ tilt is working in this period.
   Momentum (momentum_12_1_top10, registered 11-04) is -0.66%, close behind. Leverage versions all worse.
 - **Promotion:** nothing reaches the bar. Need 126 trading days (until ~May 2027) and a 3-point CAGR edge
@@ -17,6 +29,10 @@
   rebalance; no pattern to follow. Execution cost was minimal.
 - **Daily-loss rule:** last fired 11-25 (account -3.42% vs prior close), blocking buys. No effect other
   than a one-day delay on cash-sweep. Harmless insurance against a code bug buying into a crash. Keep it.
+
+## 2026-12-19: weekly review (added 2027-01-02; missed at the time)
+- **Account:** -2.16% since 11-03 vs SPY -3.60% (+1.44%, 34 days). No new fills (12, mean +3.6 bps).
+- **Forward:** qqq_only -2.65% and momentum_12_1_top10 -4.31% since 11-04. Noise; nothing promoted.
 
 ## 2026-12-12: weekly review
 - **Account tracking SPY perfectly.** -6.44% since 11-03 vs SPY -6.43%, a 0.01% difference over 29 days
